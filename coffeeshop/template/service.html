@@ -1,0 +1,44 @@
+{% extends 'base.html'%}
+
+
+
+{% load static %}
+
+
+{% block content %}
+<link rel="stylesheet" href="{%static 'css/service.css'%}">
+    <div class="services-container">
+        <h1>Our Service</h1>
+        <div class="services-grid">
+            <div class="service">
+                <img src="/static/images/menu/join us_your health mentor.jpg" alt="Coffee and Tea">
+                <h2>Coffee and Tea</h2>
+                <div class="service-button">
+                    <a href="#">&#8594;</a>
+                </div>
+            </div>
+            <div class="service">
+                <img src="/static/images/menu/7da68859-1792-455a-9f48-93f69c1109b3.jpg" alt="Brewers Equipment">
+                <h2>Brewers Equipment</h2>
+                <div class="service-button">
+                    <a href="#">&#8594;</a>
+                </div>
+            </div>
+            <div class="service">
+                <img src="/static/images/menu/TAMP IT DOWN.jpg" alt="Paper, Janitorial">
+                <h2>Paper, Janitorial</h2>
+                <div class="service-button">
+                    <a href="#">&#8594;</a>
+                </div>
+            </div>
+            <div class="service">
+                <img src="/static/images/menu/eee.jpg" alt="Food & Beverage">
+                <h2>Food & Beverage</h2>
+                <div class="service-button">
+                    <a href="#">&#8594;</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    {% endblock %}
+

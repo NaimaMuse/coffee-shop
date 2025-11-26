@@ -1,0 +1,19 @@
+{%extends 'base.html'%}
+{% load static %}
+
+
+{% block content %}
+<link rel="stylesheet" href="{%static 'css/booking_table.css'%}">
+<br>
+<br>
+<br>
+<br>
+<br>
+<div class="container">
+    <h1>Thank You!</h1>
+    <p>Your booking was successful. We look forward to seeing you!</p>
+    <a href="{% url 'book_table' %}" style="width: 170px; height: 20px; border-radius: 10px; color :white; text-decoration: none;  padding-top: 10px;">Book Another Table</a> <br>
+    <a href="{%url 'index'%} " style="width: 170px; height: 20px; border-radius: 10px; color :white; text-decoration: none">Go Back To Home</a>
+</div>
+
+{%endblock%}

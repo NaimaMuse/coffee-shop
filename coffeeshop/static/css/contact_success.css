@@ -1,0 +1,49 @@
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.success-message {
+    text-align: center;
+    background-color: #56210f; 
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(236, 227, 227, 0.1);
+}
+
+
+.success-icon {
+    width: 200px;
+    border-radius: 20%;
+    height: 200px;
+    margin-bottom: 20px;
+}
+
+h1 {
+    color: #1e0a4d;
+    margin: 0 0 10px;
+}
+
+p {
+    margin: 0 0 20px;
+    color: white;
+}
+
+.home-button {
+    display: inline-block;
+    padding: 10px 20px;
+    font-size: 16px;
+    color: white;
+    background-color: #e37b03;
+    text-decoration: none;
+    border-radius: 5px;
+    border: none;
+
+}
+
+.home-button:hover {
+    background-color: #b46e06;
+}

@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Delete Coffee</title>
+</head>
+<body>
+    <h1>Delete Coffee</h1>
+    <p>Are you sure you want to delete this coffee?</p>
+    <form method="post">
+        {% csrf_token %}
+        <button type="submit">Confirm</button>
+    </form>
+    <a href="{% url 'coffee_list' %}">Cancel</a>
+</body>
+</html>

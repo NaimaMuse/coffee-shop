@@ -1,0 +1,250 @@
+.center{
+    display: flex;
+    margin-left: 40px;
+    justify-content: space-between;
+}
+.img img{
+    height: 500px;
+}
+.text {
+    margin-left: 60px;
+    margin-top: 70px;
+}
+.text h1{
+    color: #ffffff;
+    font-size: 65px;
+    word-spacing: 10px;
+    font-weight: bolder;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
+}
+.text h1 span{
+    font-size: 45px;
+    word-spacing: 0px;
+
+}
+.text h1 span .delivery{
+    color: #ffe254;
+}
+.text p{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 20px;
+    color: white;
+}
+.text button {
+    border: 2px solid #ffe254;
+    width: 150px;
+    font-weight: bolder;
+    height: 50px;
+    font-size: 17px;
+    border-radius: 30px;
+    cursor: pointer;
+    background-color: #481d0f;
+    color: white;
+
+    
+}
+
+.text button:hover{
+    background-color: #d78b4e;
+    color:rgb(131, 27, 7) ;
+    font-weight: bolder;
+}
+h1 {
+    margin-bottom: 20px;
+    text-align: center;
+    color: white;
+}
+
+.menu-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+
+
+}
+
+.menu-item {
+    border-radius: 4px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    margin: 10px;
+    padding: 20px;
+    width: 300px;
+    text-align: center;
+    background-color: #6c2a14; 
+    transition: transform 0.3s;
+
+}
+
+.menu-item img {
+    width: 180px;
+    border-radius: 30%;
+    height: 190px;
+}
+
+.menu-item h2 {
+    margin: 10px 0 5px;
+    color: #ffffff;
+}
+.input{
+    border: 2px solid #ffe254;
+    width: 150px;
+    font-weight: bolder;
+    height: 50px;
+    font-size: 17px;
+    border-radius: 30px;
+    cursor: pointer;
+    background-color: #481d0f;
+    color: white;
+    margin-top: 15px;
+}
+
+.menu-item p {
+    margin: 5px 0;
+    color: #ff1408;
+}
+
+.rating span {
+    color: #FFD700;
+    font-size: 20px;
+}
+
+@media (max-width: 768px) {
+    .menu-item {
+        width: 100%;
+    }
+}
+
+/* about_us */
+.about-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 50px;
+    border-radius: 10px;
+    box-shadow: 50px 50px 50px rgba(0, 0, 0, 0.1);
+    width: 1000px;
+    margin: 50px auto;
+    border-radius: 4px;
+  
+    background-color: #732d15; 
+}
+
+.about-image img {
+    padding-top: 20px;
+    width: 400px;
+    height: 450px;
+    border-radius: 10px;
+}
+
+.about-text {
+    max-width: 600px;
+    margin-left: 50px;
+}
+
+.about-text h1 {
+    font-size: 36px;
+    margin-bottom: 20px;
+    font-family: cursive;
+    font-style: italic;
+    color: white;
+    text-align: center;
+    text-decoration: underline;
+}
+
+.about-text p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    color: white;
+}
+
+.learn-more {
+    width: 150px;
+    font-weight: bolder;
+    height: 50px;
+    font-size: 17px;
+    border-radius: 30px;
+    cursor: pointer;
+    background-color: #e37b03;
+    margin-left: 150px;
+    border: none;
+   
+}
+.learn-more a{
+    color: white;
+    text-decoration: none;
+
+}
+
+.learn-more:hover {
+    background-color: #643402;
+}
+
+/* our service */
+
+.services-container {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+h1 {
+    font-size: 36px;
+    margin-bottom: 40px;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+
+}
+
+.service {
+    background-color: #732d15; 
+    border-radius: 10px;
+    padding: 20px;
+    transition: transform 0.3s;
+}
+
+.service img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+.service h2 {
+    font-size: 22px;
+    margin: 20px 0;
+    color: white;
+}
+
+.service-button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 40px;
+    width: 40px;
+    background-color: #ff6347;
+    border-radius: 50%;
+    margin: 0 auto;
+    transition: background-color 0.3s;
+}
+
+.service-button a {
+    color: white;
+    font-size: 24px;
+    text-decoration: none;
+    line-height: 40px;
+}
+
+.service-button:hover {
+    background-color: #ff4500;
+}
+
+.service:hover {
+    transform: scale(1.05);
+}

@@ -1,0 +1,52 @@
+
+
+h1 {
+    text-align: center;
+    margin-top: 20px;
+    color: #ffffff;
+}
+.image{
+    width: 200px;
+    border-radius: 50%;
+    height: 150px;
+}
+.input{
+    border: 2px solid #ffe254;
+    width: 150px;
+    font-weight: bolder;
+    height: 50px;
+    font-size: 17px;
+    border-radius: 30px;
+    cursor: pointer;
+    background-color: #481d0f;
+    color: white;
+    margin-top: 15px;
+}
+
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 20px;
+}
+
+.menu-item {
+    border-radius: 4px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    margin: 10px;
+    padding: 20px;
+    width: 300px;
+    text-align: center;
+    background-color: #56210f; 
+
+}
+
+.menu-item h2 {
+    margin: 0 0 10px;
+    color: #ffffff;
+}
+
+.menu-item p {
+    margin: 5px 0;
+    color: #ffffff;
+}

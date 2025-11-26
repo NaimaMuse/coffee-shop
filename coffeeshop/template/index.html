@@ -1,0 +1,260 @@
+{% extends 'base.html'%}
+
+
+
+{% load static %}
+
+
+{% block content %}
+<!-- <link rel="stylesheet" href="{% static 'css/index.css' %}"> -->
+ <link rel="stylesheet" href="{%static 'css/index.css'%}">
+
+<div class="center">
+    <div class="text">
+        <h1>COFFEE <br> 
+    <span>Service For Office, 
+    Breakrooms <br> And 
+ <span class="delivery"> Free Delivery</span>  </span></h1>
+            <button><a href="{%url 'about'%}" style="color: white; text-decoration: none;">About Us</a></button>
+
+    </div>
+    <div class="img">
+        <img src="/static/images/[removal.ai]_50ed05de-a280-4351-84ce-b0e005eae7c3-e8905f45e72603c6309e26fed807d31a.png" alt="">
+
+    </div>
+</div>
+<br>
+<br>
+<br>
+
+<h1>Hot Coffee</h1>
+    <div class="menu-container">
+        <div class="menu-item">
+            <img src="/static/images/menu/cappucino.jpeg" alt="Cappuccino">
+            <h2>cappuccino</h2>
+            <p>$2.00</p>
+
+            <div class="rating">
+                <span>⭐</span>
+                <span>⭐</span>
+                <span>⭐</span>
+
+            </div>
+            <input class="input" type="submit">
+
+        </div>
+        <div class="menu-item">
+            <img src="/static/images/menu/espresso.jpeg" alt="Espresso">
+            <h2>espresso</h2>
+            <p>$2.00</p>
+            <div class="rating">
+                <span>⭐</span>
+                <span>⭐</span>
+                <span>⭐</span>
+            </div>
+            <input class="input" type="submit"> 
+
+        </div>
+        <div class="menu-item">
+            <img src="/static/images/menu/latte.jpeg" alt="Latte">
+            <h2>latte</h2>
+            <p>$2.80</p>
+            <div class="rating">
+                <span>⭐</span>
+                <span>⭐</span>
+                <span>⭐</span>
+                <span>⭐</span>
+                <span>⭐</span>
+            </div>
+            <input class="input" type="submit">
+
+        </div>
+        <div class="menu-item">
+            <img src="/static/images/menu/americano.jpeg" alt="Americano">
+            <h2>Americano</h2>
+            <p>$2.10</p>
+            <div class="rating">
+                <span>⭐</span>
+                <span>⭐</span>
+                <span>⭐</span>
+            </div>
+            <input class="input" type="submit">
+
+        </div>
+        <div class="menu-item">
+            <img src="/static/images/menu/mocha.jpeg" alt="Mocha">
+            <h2>Mocha</h2>
+            <p>$2.30</p>
+            <div class="rating">
+                <span>⭐</span>
+                <span>⭐</span>
+            </div>
+            <input class="input" type="submit">
+
+        </div>
+        <div class="menu-item">
+            <img src="/static/images/menu/Cortado.jpeg" alt="Cortado">
+            <h2>cortado</h2>
+            <p>$3.00</p>
+            <div class="rating">
+                <span>⭐</span>
+                <span>⭐</span>
+                <span>⭐</span>
+                <span>⭐</span>
+                <span>⭐</span>
+            </div>
+            <input class="input" type="submit">
+
+        </div>
+    </div>
+    <br>
+    <br>
+    <br>
+   
+<h1 >Ice Coffee</h1>
+    <div class="menu-container">
+        <div class="menu-item">
+            <img src="/static/images/menu/iced_mocha.jpeg" alt="Cappuccino">
+            <h2>cappuccino</h2>
+            <p>$2.00</p>
+
+            <div class="rating">
+                <span>⭐</span>
+                <span>⭐</span>
+                <span>⭐</span>
+
+            </div>
+            <input class="input" type="submit">
+
+        </div>
+        <div class="menu-item">
+            <img src="/static/images/menu/iced_caramel.jpeg" alt="Espresso">
+            <h2>espresso</h2>
+            <p>$2.00</p>
+            <div class="rating">
+                <span>⭐</span>
+                <span>⭐</span>
+                <span>⭐</span>
+            </div>
+            <input class="input" type="submit">
+
+        </div>
+        <div class="menu-item">
+            <img src="/static/images/menu/iced_coffee.jpeg" alt="Latte">
+            <h2>latte</h2>
+            <p>$2.80</p>
+            <div class="rating">
+                <span>⭐</span>
+                <span>⭐</span>
+                <span>⭐</span>
+                <span>⭐</span>
+                <span>⭐</span>
+            </div>
+            <input class="input" type="submit">
+
+        </div>
+        <div class="menu-item">
+            <img src="/static/images/menu/iced latte.jpeg" alt="Americano">
+            <h2>Americano</h2>
+            <p>$2.10</p>
+            <div class="rating">
+                <span>⭐</span>
+                <span>⭐</span>
+                <span>⭐</span>
+            </div>
+            <input class="input" type="submit">
+
+        </div>
+        <div class="menu-item">
+            <img src="/static/images/menu/iced_brew.jpeg" alt="Mocha">
+            <h2>Mocha</h2>
+            <p>$2.30</p>
+            <div class="rating">
+                <span>⭐</span>
+                <span>⭐</span>
+            </div>
+            <input class="input" type="submit">
+
+        </div>
+        <div class="menu-item">
+            <img src="/static/images/menu/vanilla_iced.jpeg" alt="Cortado">
+            <h2>cortado</h2>
+            <p>$3.00</p>
+            <div class="rating">
+                <span>⭐</span>
+                <span>⭐</span>
+                <span>⭐</span>
+                <span>⭐</span>
+                <span>⭐</span>
+            </div>
+            <input class="input" type="submit">
+
+        </div>
+    </div>
+   
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+
+    <div class="about-container">
+        <div class="about-image">
+            <img src="/static/images/abouuut.jpg" alt="Coffee Shop">
+        </div>
+        <div class="about-text">
+            <h1>About Us</h1>
+            <p>Our coffee shop has been serving the community with the finest coffee since 1999. We believe in providing a cozy atmosphere where friends and family can come together to enjoy great coffee, delicious pastries, and friendly service.</p>
+            <p>Our baristas are passionate about coffee and take great pride in brewing the perfect cup for each customer. We source our beans from sustainable farms and roast them to perfection in-house.</p>
+            <p>Come visit us and experience the warmth and charm of our coffee shop. Whether you're looking for a place to relax, work, or catch up with friends, we have the perfect spot for you.</p>                           
+          
+              <button class="learn-more"><a href="{%url 'contact_us'%}">Contact Us</a></button>
+
+        </div>
+    </div>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+
+
+    <div class="services-container">
+        <h1>Our Service</h1>
+        <div class="services-grid">
+            <div class="service">
+                <img src="/static/images/menu/join us_your health mentor.jpg" alt="Coffee and Tea">
+                <h2>Coffee and Tea</h2>
+                <div class="service-button">
+                    <a href="#">&#8594;</a>
+                </div>
+            </div>
+            <div class="service">
+                <img src="/static/images/menu/7da68859-1792-455a-9f48-93f69c1109b3.jpg" alt="Brewers Equipment">
+                <h2>Brewers Equipment</h2>
+                <div class="service-button">
+                    <a href="#">&#8594;</a>
+                </div>
+            </div>
+            <div class="service">
+                <img src="/static/images/menu/TAMP IT DOWN.jpg" alt="Paper, Janitorial">
+                <h2>Paper, Janitorial</h2>
+                <div class="service-button">
+                    <a href="#">&#8594;</a>
+                </div>
+            </div>
+            <div class="service">
+                <img src="/static/images/menu/eee.jpg" alt="Food & Beverage">
+                <h2>Food & Beverage</h2>
+                <div class="service-button">
+                    <a href="#">&#8594;</a>
+                </div>
+            </div>
+        </div>
+    </div>
+{% endblock %}

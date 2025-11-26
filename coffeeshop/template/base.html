@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    {% load static %}
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee Shop</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.1/css/all.min.css">
+   <link rel="stylesheet" href="{% static 'bootstrap/css/bootstrap.min.css' %}">
+</head>
+<body>
+       
+
+        
+                <header>
+                    <nav class="navbar">
+                        <div class="logo">Coffee Shop</div>
+                        <input type="checkbox" id="toggle">
+                        <label for="toggle" class="burger">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </label>
+                        <ul class="nav-links">
+                            <li><a href="{% url 'index'%}" class="active">Home</a></li>
+                            <li><a href="{% url 'icecoffee'%}">Menu</a></li>
+                            <li><a href="{% url 'about' %}">About Us</a></li>
+                            <li><a href="{%url 'contact_us'%}">Contact Us</a></li>
+                            <li><a href="{% url 'service' %}">Service</a></li>
+                            <li><a href="{%url 'book_table'%}">Book Table</a></li>
+                            {%if user.is_authenticated %}
+                                <li><a href="{% url 'logout' %}" class="active">Logout</a></li>
+                            {%else%}
+                                <li><a href="{% url 'login' %}" class="active">Login</a></li>
+                                <li><a href="{% url 'register' %}" class="active">register</a></li>
+
+                                {%endif%}
+
+
+                        </ul>
+                    </nav>
+                </header>
+                {% block content %}
+                {% endblock %}
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+
+  <footer class="footer">
+    <div class="containerr">
+        <div class="row">
+            <div class="footer-col">
+                <h4>company</h4>
+                <ul>
+                    <li><a href="{%url 'about'%}">about us</a></li>
+                    <li><a href="{% url 'service' %}">our services</a></li>
+                    <li><a href="{%url 'contact_us'%}">Contact Us</a></li>
+                    <li><a href="{%url 'about'%}">about us</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>get help</h4>
+                <ul>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">shipping</a></li>
+                    <li><a href="#">returns</a></li>
+                    <li><a href="#">order status</a></li>
+                    <li><a href="#">payment options</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>online shop</h4>
+                <ul>
+                    <li><a href="#">watch</a></li>
+                    <li><a href="#">bag</a></li>
+                    <li><a href="#">shoes</a></li>
+                    <li><a href="#">dress</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>follow us</h4>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+  <!-- END OF FOOTER -->
+    </body>
+    </html>
+    

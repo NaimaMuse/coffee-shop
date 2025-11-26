@@ -1,0 +1,23 @@
+{% extends 'base.html'%}
+
+
+
+{% load static %}
+
+
+{% block content %}
+<link rel="stylesheet" href="{%static 'css/register.css'%}">
+<div class="form-container">
+
+<h1>register</h1>
+<form method="post" action="">
+    <br>
+    {% csrf_token %}
+    <br>
+    {{form.as_p}}
+    <input type="submit" name="create user" id="">
+    </form>
+</div>
+
+
+{% endblock %}

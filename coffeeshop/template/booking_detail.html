@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Booking Detail</title>
+</head>
+<body>
+    <h1>Booking Detail</h1>
+    <p>Date: {{ Booking.date }}</p>
+    <p>Time: {{ Booking.time }}</p>
+    <p>Guests: {{ Booking.guests }}</p>
+    <p>Special Requests: {{ booking.special_requests }}</p>
+    <a href="{% url 'booking_list' %}">Back to list</a>
+</body>
+</html>

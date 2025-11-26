@@ -1,0 +1,29 @@
+{% extends 'base.html'%}
+
+
+
+{% load static %}
+
+
+{% block content %}
+<link rel="stylesheet" href="{%static 'css/aboutus.css'%}">
+<br>
+<br>
+<br>
+<br>
+                    <div class="about-container">
+                        <div class="about-image">
+                            <img src="/static/images/abouuut.jpg" alt="Coffee Shop">
+                        </div>
+                        <div class="about-text">
+                            <h1>About Us</h1>
+                            <p>Our coffee shop has been serving the community with the finest coffee since 1999. We believe in providing a cozy atmosphere where friends and family can come together to enjoy great coffee, delicious pastries, and friendly service.</p>
+                            <p>Our baristas are passionate about coffee and take great pride in brewing the perfect cup for each customer. We source our beans from sustainable farms and roast them to perfection in-house.</p>
+                            <p>Come visit us and experience the warmth and charm of our coffee shop. Whether you're looking for a place to relax, work, or catch up with friends, we have the perfect spot for you.</p>                           
+                          
+                              <button class="learn-more"><a href="{%url 'contact_us'%}">Contact Us</a></button>
+
+                        </div>
+                    </div>
+                    {% endblock %}
+

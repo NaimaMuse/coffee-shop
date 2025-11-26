@@ -1,0 +1,42 @@
+
+{% extends 'base.html'%}
+
+{% load static %}
+
+
+{% block content %}
+<link rel="stylesheet" href="{%static 'css/hotcoffee.css'%}">
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+    <h1 class="h-ice">Ice Coffee</h1>
+    <div class="menu">
+        {% for iced_coffee in ice_coffees %}
+        <div class="menu-item">
+            {% if iced_coffee.ch_image %}
+            <img class="image" src="{{ iced_coffee.ch_image.url }}" alt="{{ iced_coffee.name }}">
+            {% endif %}
+                <h2>{{iced_coffee.name}}</h2>
+                <p>${{iced_coffee.price}}</p>
+                <p>{{iced_coffee.rating}}</p>
+                <br>
+                <br>
+                <a  href="{%url 'contact_us'%} " style="text-decoration: none; color: white; height: 60px; width: 400px;  border: none;"> contact_us</a>
+
+            </div>
+            {% endfor %}
+    </div>
+
+{% endblock %}
+
+    
+
+
